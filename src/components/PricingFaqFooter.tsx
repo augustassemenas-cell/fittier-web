@@ -317,6 +317,18 @@ export const PricingFaqFooter: React.FC = () => {
             </div>
           </div>
 
+          <nav aria-label="Guides" className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-[#8E8E98]">
+            <a href="/ai-calorie-tracker.html" className="hover:text-[#F5F5F8] transition-colors">AI calorie tracker</a>
+            <a href="/calorie-counter-app.html" className="hover:text-[#F5F5F8] transition-colors">Calorie counter app</a>
+            <a href="/macro-tracker-app.html" className="hover:text-[#F5F5F8] transition-colors">Macro tracker</a>
+            <a href="/protein-tracker.html" className="hover:text-[#F5F5F8] transition-colors">Protein tracker</a>
+            <a href="/food-photo-calorie-scanner.html" className="hover:text-[#F5F5F8] transition-colors">Food photo scanner</a>
+            <a href="/daily-fitness-score.html" className="hover:text-[#F5F5F8] transition-colors">Daily fitness score</a>
+            <a href="/sleep-and-recovery-score.html" className="hover:text-[#F5F5F8] transition-colors">Sleep and recovery</a>
+            <a href="/fitness-streak-habit-tracker.html" className="hover:text-[#F5F5F8] transition-colors">Streak tracker</a>
+            <a href="/how-to-lose-weight-calorie-deficit.html" className="hover:text-[#F5F5F8] transition-colors">Calorie deficit basics</a>
+          </nav>
+
           <p className="text-[11px] text-[#8E8E98] leading-relaxed max-w-3xl">
             FitTier is a habit and fitness tracker, not medical advice.
           </p>

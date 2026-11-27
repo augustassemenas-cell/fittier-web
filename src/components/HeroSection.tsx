@@ -4,9 +4,9 @@ import { AppStoreBadge, FitTierAppIcon } from './AppStoreBadge';
 
 export { AppStoreBadge, AppleLogo, FitTierAppIcon } from './AppStoreBadge';
 
-const HERO_CENTER_SRC = '/assets/aistudio/FitTier_Web_03b_Tier_S_Dial_d9f19b3b.png';
-const HERO_LEFT_SRC = '/assets/aistudio/FitTier_Web_01_Home_6135fb30.png';
-const HERO_RIGHT_SRC = '/assets/aistudio/FitTier_Web_07_Food_5a90b089.png';
+const HERO_CENTER_SRC = '/assets/aistudio/FitTier_Web_03b_Tier_S_Dial_d9f19b3b.webp';
+const HERO_LEFT_SRC = '/assets/aistudio/FitTier_Web_01_Home_6135fb30.webp';
+const HERO_RIGHT_SRC = '/assets/aistudio/FitTier_Web_07_Food_5a90b089.webp';
 
 export const HeroSection: React.FC = () => {
   const [heroImgError, setHeroImgError] = useState(false);

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import fitTierIconImg from '../assets/images/fittier_icon.png';
+import fitTierIconImg from '../assets/images/fittier_icon.webp';
 
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/fittier-daily-tier-score/id6799959086';
 export const PRIVACY_URL = 'https://fittier.app/privacy.html';
