@@ -89,7 +89,7 @@ export const AppStoreKitModal: React.FC<AppStoreKitModalProps> = ({ open, onClos
       >
         <div className="flex flex-wrap items-start justify-between gap-4 pb-5 border-b border-[#262630]">
           <div>
-            <div className="text-xs font-mono font-semibold text-[#7C6CF0]">
+            <div className="text-xs font-display tabular-nums font-semibold text-[#7C6CF0]">
               App Store Connect Ready · 1290 × 2796 px (6.7&quot; / 6.9&quot; Display)
             </div>
             <h3 id="appstore-kit-title" className="mt-1 font-display text-xl md:text-2xl font-bold text-[#F5F5F8]">
@@ -139,7 +139,7 @@ export const AppStoreKitModal: React.FC<AppStoreKitModalProps> = ({ open, onClos
                 <div className="mt-2.5 text-xs font-semibold text-[#F5F5F8]">
                   {asset.title}
                 </div>
-                <div className="text-[11px] font-mono text-[#9A9AA8]">1290 × 2796 PNG</div>
+                <div className="text-[11px] font-display tabular-nums text-[#9A9AA8]">1290 × 2796 PNG</div>
               </div>
 
               <div className="space-y-1.5">

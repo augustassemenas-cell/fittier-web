@@ -16,45 +16,35 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate }) => {
             e.preventDefault();
             onNavigate('top');
           }}
-          className="font-display text-xl font-extrabold tracking-tight text-[#F5F5F8] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7C6CF0] rounded-sm"
+          className="font-display text-xl font-bold tracking-tight text-[#F5F5F8] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7C6CF0] rounded-sm"
         >
           FitTier
         </a>
 
-        {/* Zone 2: 5 concise single-line text links */}
+        {/* Zone 2: Clean single-line navigation links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#9A9AA8]"
+          className="hidden md:flex items-center gap-8 text-sm font-medium text-[#9A9AA8]"
         >
           <a
-            href="#how-it-works"
+            href="#showcase"
             onClick={(e) => {
               e.preventDefault();
-              onNavigate('how-it-works');
+              onNavigate('showcase');
             }}
             className="hover:text-[#F5F5F8] transition-colors whitespace-nowrap shrink-0"
           >
-            How it works
+            Screens
           </a>
           <a
-            href="#tier-scale"
+            href="#tiers"
             onClick={(e) => {
               e.preventDefault();
-              onNavigate('tier-scale');
+              onNavigate('tiers');
             }}
             className="hover:text-[#F5F5F8] transition-colors whitespace-nowrap shrink-0"
           >
-            Tier scale
-          </a>
-          <a
-            href="#features"
-            onClick={(e) => {
-              e.preventDefault();
-              onNavigate('features');
-            }}
-            className="hover:text-[#F5F5F8] transition-colors whitespace-nowrap shrink-0"
-          >
-            Features
+            Tiers
           </a>
           <a
             href="#pricing"
@@ -78,7 +68,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate }) => {
           </a>
         </nav>
 
-        {/* Zone 3: 1 primary CTA */}
+        {/* Zone 3: Single primary CTA */}
         <div className="flex items-center shrink-0">
           <a
             href={APP_STORE_URL}

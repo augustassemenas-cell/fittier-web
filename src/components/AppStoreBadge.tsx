@@ -71,9 +71,9 @@ export const FitTierAppIcon: React.FC<{ size?: 'sm' | 'md' | 'lg' }> = ({ size =
 
   return (
     <motion.div
-      whileHover={{ scale: 1.06, rotate: -2 }}
-      transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-      className={`${box} shrink-0 overflow-hidden shadow-lg shadow-[#7437DE]/25 border border-white/10 flex items-center justify-center`}
+      whileHover={{ scale: 1.07, rotate: -2 }}
+      transition={{ type: 'spring', stiffness: 360, damping: 22 }}
+      className={`${box} shrink-0 overflow-hidden shadow-[0_8px_28px_rgba(124,108,240,0.32)] border border-white/15 flex items-center justify-center bg-[#0D0D11]`}
       style={
         imgFailed
           ? { background: 'linear-gradient(45deg, #7437DE 0%, #DC4390 100%)' }

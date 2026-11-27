@@ -1,18 +1,12 @@
-import { useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { PointerAura } from './components/PointerAura';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
-import { HowItWorksAndScale } from './components/HowItWorksAndScale';
-import { LiveTierSimulator } from './components/LiveTierSimulator';
-import { FeaturesAndScreens } from './components/FeaturesAndScreens';
+import { AppShowcase } from './components/AppShowcase';
 import { PricingFaqFooter } from './components/PricingFaqFooter';
-import { AppStoreKitModal } from './components/AppStoreKitModal';
 
 export default function App() {
-  const [kitOpen, setKitOpen] = useState(false);
-
   const handleNavigate = (sectionId: string) => {
     const el = document.getElementById(sectionId);
     el?.scrollIntoView({ behavior: 'smooth' });
@@ -28,14 +22,10 @@ export default function App() {
 
           <main>
             <HeroSection />
-            <HowItWorksAndScale />
-            <LiveTierSimulator />
-            <FeaturesAndScreens onOpenKit={() => setKitOpen(true)} />
-            <PricingFaqFooter onOpenKit={() => setKitOpen(true)} />
+            <AppShowcase />
+            <PricingFaqFooter />
           </main>
         </div>
-
-        <AppStoreKitModal open={kitOpen} onClose={() => setKitOpen(false)} />
       </div>
     </MotionConfig>
   );
