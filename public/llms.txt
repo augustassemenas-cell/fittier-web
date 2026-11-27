@@ -16,6 +16,9 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 ## Links
 - [Home](https://fittier.app/): product overview, Tier scale, FAQ
 - [App Store](https://apps.apple.com/us/app/fittier-daily-tier-score/id6799959086): download FitTier
+- [AI calorie tracker](https://fittier.app/ai-calorie-tracker.html): meal photo scanning, macros
+- [Daily fitness score](https://fittier.app/daily-fitness-score.html): how the S to F grade works
+- [Macro tracker](https://fittier.app/macro-tracker-app.html): protein, carbs, fat tracking
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
 
