@@ -16,9 +16,24 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 ## Links
 - [Home](https://fittier.app/): product overview, Tier scale, FAQ
 - [App Store](https://apps.apple.com/us/app/fittier-daily-tier-score/id6799959086): download FitTier
-- [AI calorie tracker](https://fittier.app/ai-calorie-tracker.html): meal photo scanning, macros
-- [Daily fitness score](https://fittier.app/daily-fitness-score.html): how the S to F grade works
-- [Macro tracker](https://fittier.app/macro-tracker-app.html): protein, carbs, fat tracking
+- [AI calorie tracker for iPhone](https://fittier.app/ai-calorie-tracker.html): FitTier is an AI calorie and meal tracker for iPhone
+- [Daily fitness score: how the S to F grade works](https://fittier.app/daily-fitness-score.html): FitTier turns food, workouts, sleep and mood into one daily fitness score from 0 to 100 and a tier from S to F
+- [Macro and protein tracker for iPhone](https://fittier.app/macro-tracker-app.html): Track calories, protein, carbs and fat with FitTier
+- [Calorie counter app that does the counting for you](https://fittier.app/calorie-counter-app.html): A calorie counter for iPhone that skips the manual searching
+- [Protein tracker: see your protein every day](https://fittier.app/protein-tracker.html): Track protein every day with FitTier
+- [Food photo calorie scanner](https://fittier.app/food-photo-calorie-scanner.html): Scan your meal with your iPhone camera
+- [Calorie deficit basics for losing weight](https://fittier.app/how-to-lose-weight-calorie-deficit.html): A plain-language guide to calorie deficits and why consistent tracking matters, plus how FitTier helps you stay on track
+- [Sleep and recovery in your daily fitness score](https://fittier.app/sleep-and-recovery-score.html): Why sleep, mood and stress belong in a daily fitness grade, and how FitTier turns a quick check-in into a recovery score
+- [Fitness streak and habit tracker](https://fittier.app/fitness-streak-habit-tracker.html): Build a daily streak by logging every day
+- [AI calorie tracker for iPhone](https://fittier.app/ai-calorie-tracker.html): FitTier is an AI calorie and meal tracker for iPhone
+- [Daily fitness score: how the S to F grade works](https://fittier.app/daily-fitness-score.html): FitTier turns food, workouts, sleep and mood into one daily fitness score from 0 to 100 and a tier from S to F
+- [Macro and protein tracker for iPhone](https://fittier.app/macro-tracker-app.html): Track calories, protein, carbs and fat with FitTier
+- [Calorie counter app that does the counting for you](https://fittier.app/calorie-counter-app.html): A calorie counter for iPhone that skips the manual searching
+- [Protein tracker: see your protein every day](https://fittier.app/protein-tracker.html): Track protein every day with FitTier
+- [Food photo calorie scanner](https://fittier.app/food-photo-calorie-scanner.html): Scan your meal with your iPhone camera
+- [Calorie deficit basics for losing weight](https://fittier.app/how-to-lose-weight-calorie-deficit.html): A plain-language guide to calorie deficits and why consistent tracking matters, plus how FitTier helps you stay on track
+- [Sleep and recovery in your daily fitness score](https://fittier.app/sleep-and-recovery-score.html): Why sleep, mood and stress belong in a daily fitness grade, and how FitTier turns a quick check-in into a recovery score
+- [Fitness streak and habit tracker](https://fittier.app/fitness-streak-habit-tracker.html): Build a daily streak by logging every day
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
 
