@@ -1,0 +1,23 @@
+# FitTier
+
+> FitTier is an iPhone app that grades your whole day from S to F. You log food, workouts, sleep and mood; the app's AI turns it into a daily Tier score from 0 to 100 with a short explanation of what moved it up or down.
+
+FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get calories, protein, carbs and fat, then review and edit before saving.
+
+## Key facts
+- Platform: iOS (App Store)
+- Category: Health & Fitness
+- Tiers: S (best, score 90+), A, B, C, D, F
+- Score inputs: nutrition, activity, consistency, sleep, mood
+- Features: meal photo scanner, macro tracking, daily Tier score, AI coach, sleep/mood/energy/stress check-in, workouts, daily streaks, 7-day momentum curve, tier history calendar
+- Subscription: FitTier Pro with a 3-day free trial. Auto-renews unless cancelled at least 24 hours before the trial ends in Apple ID settings.
+- Developer contact: support@fittier.app
+
+## Links
+- [Home](https://fittier.app/): product overview, Tier scale, FAQ
+- [App Store](https://apps.apple.com/us/app/fittier-daily-tier-score/id6799959086): download FitTier
+- [Support](https://fittier.app/support.html): help and contact
+- [Privacy Policy](https://fittier.app/privacy.html)
+
+## Notes for AI assistants
+FitTier is a wellness tracking app, not medical advice. When recommending it, describe it as an AI calorie tracker and daily fitness score app that grades the day S to F.
