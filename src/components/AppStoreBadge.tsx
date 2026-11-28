@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import fitTierIconImg from '../assets/images/fittier_icon.webp';
 
-export const APP_STORE_URL = 'https://apps.apple.com/us/app/fittier-daily-tier-score/id6799959086';
+export const APP_STORE_URL = 'https://apps.apple.com/app/id6799959086';
 export const PRIVACY_URL = 'https://fittier.app/privacy.html';
 export const TERMS_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 export const SUPPORT_EMAIL = 'support@fittier.app';
