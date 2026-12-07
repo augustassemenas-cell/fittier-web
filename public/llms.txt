@@ -39,6 +39,8 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [A food diary app that takes seconds, not minutes](https://fittier.app/food-diary-app-iphone.html): A simple food diary app for iPhone. Snap or type your meals, see calories and macros, and review your day with a graded summary.
 - [Workout and nutrition tracking in one app](https://fittier.app/workout-and-nutrition-tracker-app.html): Track workouts and nutrition in one iPhone app. FitTier logs meals from a photo, records training, sleep and mood, and grades your day from S to F.
 - [A weight loss tracker app that rewards consistency](https://fittier.app/weight-loss-tracker-app-iphone.html): A weight loss tracker app for iPhone that logs meals from a photo and scores calories, protein, activity and sleep so you stay consistent.
+- [One daily score for calories, workouts and sleep](https://fittier.app/app-that-combines-calories-workouts-sleep-into-one-score.html): An iPhone app that combines calories, workouts, sleep and mood into one 0 to 100 daily score and S to F tier.
+- [A MacroFactor alternative that grades your whole day](https://fittier.app/macrofactor-alternative.html): FitTier logs meals from a photo, tracks macros and grades food, workouts, sleep and mood from S to F.
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
 
