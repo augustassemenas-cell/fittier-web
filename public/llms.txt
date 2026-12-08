@@ -10,7 +10,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - Tiers: S (best, score 90+), A, B, C, D, F
 - Score inputs: nutrition, activity, consistency, sleep, mood
 - Features: meal photo scanner, macro tracking, daily Tier score, AI coach, sleep/mood/energy/stress check-in, workouts, daily streaks, 7-day momentum curve, tier history calendar
-- Subscription: FitTier Pro with a 3-day free trial. Auto-renews unless cancelled at least 24 hours before the trial ends in Apple ID settings.
+- Subscription: only the FitTier Pro annual plan includes a 3-day free trial; monthly plans have no trial. Auto-renews unless cancelled at least 24 hours before the trial ends in Apple ID settings.
 - Developer contact: support@fittier.app
 
 ## Links
@@ -30,7 +30,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [A Lose It alternative built around a daily grade](https://fittier.app/lose-it-alternative.html): A Lose It alternative for iPhone: FitTier estimates calories and macros from a meal photo and grades your day from S to F so you stay consistent.
 - [FitTier frequently asked questions](https://fittier.app/faq.html): Answers about FitTier: how the S to F daily grade works, meal photo calorie tracking, the AI coach, streaks, the free trial and which devices are supported.
 - [How to choose the best macro tracker app for iPhone](https://fittier.app/best-macro-tracker-app-iphone.html): How to pick the best macro tracker app for iPhone: logging speed, protein focus, accuracy, and daily feedback. See how FitTier tracks calories, protein, carbs and fat.
-- [A calorie tracker for iPhone you can try free](https://fittier.app/free-calorie-tracker-app-iphone.html): Try FitTier free for 3 days: an iPhone calorie tracker with meal photo logging, macros, an AI coach and a daily S to F grade.
+- [A calorie tracker for iPhone you can try free](https://fittier.app/free-calorie-tracker-app-iphone.html): FitTier Pro Annual has a 3-day free trial: an iPhone calorie tracker with meal photo logging, macros, an AI coach and a daily S to F grade.
 - [How many calories should I eat a day?](https://fittier.app/how-many-calories-should-i-eat.html): A plain-language way to estimate daily calories: BMR, activity level and goal. Then track it with a photo-based calorie tracker like FitTier.
 - [How much protein do I need per day?](https://fittier.app/how-much-protein-per-day.html): Typical daily protein ranges for general health, fat loss and muscle gain, and an easy way to track protein from meal photos with FitTier.
 - [How many hours of sleep do you need for fitness?](https://fittier.app/how-many-hours-of-sleep-for-fitness.html): Adults generally need 7 or more hours of sleep. Learn why sleep matters for training, appetite and recovery, and how FitTier scores it in your daily grade.
