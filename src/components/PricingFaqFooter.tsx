@@ -33,7 +33,7 @@ export const PricingFaqFooter: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-3xl"
+            className="max-w-3xl mx-auto text-center"
           >
             <h2
               className="font-display font-bold tracking-tight text-[#F5F5F8]"
@@ -43,7 +43,7 @@ export const PricingFaqFooter: React.FC = () => {
             </h2>
           </motion.div>
 
-          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch max-w-3xl">
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch max-w-3xl mx-auto">
             {/* Pro Monthly */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -142,7 +142,7 @@ export const PricingFaqFooter: React.FC = () => {
             </motion.div>
           </div>
 
-          <p className="mt-5 text-xs text-[#8E8E98] max-w-2xl leading-relaxed">
+          <p className="mt-5 text-xs text-[#8E8E98] max-w-3xl mx-auto text-center leading-relaxed">
             Auto-renews unless canceled 24h before period end. Manage anytime in Apple ID settings.
           </p>
         </div>
