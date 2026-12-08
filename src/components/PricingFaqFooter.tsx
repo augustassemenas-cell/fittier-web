@@ -43,7 +43,7 @@ export const PricingFaqFooter: React.FC = () => {
             </h2>
           </motion.div>
 
-          <div className="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch max-w-3xl">
             {/* Pro Monthly */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -137,48 +137,6 @@ export const PricingFaqFooter: React.FC = () => {
                 >
                   <span>Start 3-Day Free Trial</span>
                   <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover/cta:translate-x-1" aria-hidden="true" />
-                </a>
-              </GlowCard>
-            </motion.div>
-
-            {/* Unlimited */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.12 }}
-              transition={{ duration: 0.45, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-              className="h-full"
-            >
-              <GlowCard
-                className="h-full rounded-3xl bg-[#18181E] border border-[#262630] p-7"
-                glowColor="rgba(247, 213, 74, 0.14)"
-              >
-                <div>
-                  <div className="font-display text-lg font-bold text-[#F5F5F8]">
-                    FitTier Unlimited
-                  </div>
-
-                  <div className="mt-4 flex items-baseline gap-1.5">
-                    <span className="font-display text-4xl font-bold tracking-tight tabular-nums text-[#F5F5F8]">
-                      $24.99
-                    </span>
-                    <span className="text-sm text-[#9A9AA8]">/ month</span>
-                  </div>
-
-                  <ul className="mt-6 pt-5 border-t border-[#262630] space-y-2.5 text-sm text-[#9A9AA8]">
-                    <li>Everything in FitTier Pro</li>
-                    <li>Highest AI photo &amp; workout limits</li>
-                    <li>Extended Tier Coach sessions</li>
-                  </ul>
-                </div>
-
-                <a
-                  href={APP_STORE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-7 w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#0D0D11] border border-[#262630] hover:border-[#7C6CF0] text-[#F5F5F8] text-sm font-semibold transition-colors"
-                >
-                  Get FitTier Unlimited
                 </a>
               </GlowCard>
             </motion.div>
