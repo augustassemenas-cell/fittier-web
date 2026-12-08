@@ -72,7 +72,7 @@ export interface FaqItem {
 export const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'Is it free?',
-    a: 'Free to download; AI scoring and coaching are part of Pro, Pro Annual, and Unlimited.',
+    a: 'Free to download; AI scoring and coaching are part of Pro and Pro Annual.',
   },
   {
     q: 'What devices?',
