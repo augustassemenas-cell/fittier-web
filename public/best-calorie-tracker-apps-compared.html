@@ -25,6 +25,26 @@ small,.mut{color:var(--mut)}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
 .stat b{display:block;font-size:30px;line-height:1.1;color:var(--pri2)}
 .stat span{font-size:13px;color:var(--mut)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center;margin-bottom:8px}
+.hero img{width:100%;height:auto;border-radius:26px;border:1px solid var(--pri);box-shadow:0 0 60px #7c6cf055}
+.badge{display:inline-block;background:linear-gradient(90deg,#FFC83D,#FF9F43);color:#0D0D11;font-weight:900;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:5px 12px;margin-bottom:10px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.why div{background:linear-gradient(160deg,#241f45,#16161d);border:1px solid #3b3470;border-radius:16px;padding:16px}
+.why b{display:block;font-size:17px;margin-bottom:4px}
+.why span{color:#cfcfda;font-size:15px}
+.why i{font-style:normal;display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--pri);align-items:center;justify-content:center;font-weight:900;margin-bottom:8px}
+.cov{margin:14px 0}
+.cov div{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:15px}
+.cov span{width:110px;font-weight:700}
+.cov i{display:block;height:22px;border-radius:8px;background:#3a3a48}
+.cov em{font-style:normal;color:var(--mut);font-size:13px}
+.cov .me i{background:linear-gradient(90deg,var(--pri),var(--pri2));box-shadow:0 0 16px #7c6cf080}
+.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.day div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.day b{display:block;font-size:22px}
+.day small{display:block}
+.day .res{background:linear-gradient(160deg,#4a3b00,#16161d);border-color:var(--s)}
+.day .res b{color:var(--s);font-size:40px;line-height:1}
 .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .pick{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--pri);border-radius:14px;padding:14px 16px}
 .pick .q{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
@@ -71,13 +91,19 @@ details p{margin:8px 0 0;color:#cfcfda}
 .cta-box{margin-top:48px;background:linear-gradient(135deg,#2a2550,#16161d);border:1px solid var(--pri);border-radius:20px;padding:26px;text-align:center}
 .cta-box h2{margin:0 0 8px}
 ul.plain{padding-left:20px;color:#cfcfda}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero img{max-width:260px;margin:0 auto}}
 @media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}.ladder div{font-size:24px}}
 </style></head>
 <body><main>
 <p class="nav"><a href="/">FitTier</a></p>
+<div class="hero"><div>
+<span class="badge">Most complete daily picture</span>
 <h1>Best calorie tracker apps compared (2026)</h1>
-<p class="lead">Six iPhone calorie trackers, one clear view of who each app is best for. No walls of text: pick your goal, check the chart, decide.</p>
+<p class="lead">Calories are only one piece of your day. See how six popular trackers compare, and why FitTier is the one that grades <b>food, workouts, sleep and mood</b> together, from S to F.</p>
+<p><a class="cta" href="https://apps.apple.com/app/id6799959086">Get FitTier on the App Store</a><br><small>3-day free trial on the FitTier Pro annual plan.</small></p>
 <p><small>By the FitTier team &middot; Last reviewed December 11, 2026. FitTier is one of the apps compared here, so read this as a vendor comparison and verify details in each app's App Store listing.</small></p>
+</div>
+<img src="/assets/aistudio/FitTier_Web_03b_Tier_S_Dial_d9f19b3b.webp" alt="FitTier app showing an S tier daily grade of 95 out of 100" width="450" height="974"></div>
 
 <div class="stats">
 <div class="stat"><b>6</b><span>apps compared</span></div>
@@ -98,6 +124,27 @@ ul.plain{padding-left:20px;color:#cfcfda}
 </div>
 <p style="margin-top:18px"><a class="cta" href="https://apps.apple.com/app/id6799959086">Get FitTier on the App Store</a><br><small>3-day free trial on the FitTier Pro annual plan.</small></p>
 
+<h2>Why people pick FitTier</h2>
+<p class="sub">Other trackers answer "how many calories?". FitTier answers "was today a good day?".</p>
+<div class="why">
+<div><i>S</i><b>One grade for your whole day</b><span>Food, workouts, sleep and mood become one score from 0 to 100 and a letter from S to F, with a plain-English reason.</span></div>
+<div><i>1</i><b>Snap a meal, done</b><span>Photo logging estimates calories, protein, carbs and fat in seconds. Review, tweak, save.</span></div>
+<div><i>AI</i><b>A coach that knows your day</b><span>Ask what to eat tonight or how to reach S tier. Answers use your own logged data.</span></div>
+<div><i>zZ</i><b>Recovery counts</b><span>Sleep, mood, energy and stress sit next to your calories, because a great diet on 4 hours of sleep is not a great day.</span></div>
+<div><i>7d</i><b>Streaks and momentum</b><span>A daily streak, a 7-day momentum curve and a tier history calendar make progress visible and fun.</span></div>
+<div><i>&#9733;</i><b>Tracking that feels like a game</b><span>Chasing S tier turns logging from a chore into something you actually want to open every day.</span></div>
+</div>
+
+<h3 style="margin-top:28px">An example FitTier day</h3>
+<div class="day">
+<div><small>Breakfast</small><b>Logged</b><small>photo, 12 sec</small></div>
+<div><small>Workout</small><b>45 min</b><small>strength</small></div>
+<div><small>Sleep</small><b>7.5 h</b><small>quality 4/5</small></div>
+<div><small>Mood</small><b>8/10</b><small>stress low</small></div>
+<div class="res"><small>Today's tier</small><b>S</b><small>95 / 100</small></div>
+</div>
+<p><small>Illustrative example of how a day is scored, not a real user's data.</small></p>
+
 <h2>At a glance: what each app is built for</h2>
 <p class="sub">Filled circle = core focus of the app. Empty circle = not a core focus (it may exist as a side feature).</p>
 <div class="wrap"><table>
@@ -111,6 +158,17 @@ ul.plain{padding-left:20px;color:#cfcfda}
 </table></div>
 <div class="legend"><span><i class="on"></i> core focus</span><span><i class="half"></i> partly (e.g. paid tier)</span><span><i class="off"></i> not a core focus</span></div>
 <p><small>Based on each app's public positioning as of December 2026; features change, so check each App Store listing. Pricing for other apps is intentionally not listed.</small></p>
+
+<h3 style="margin-top:28px">Coverage: how many of the 6 criteria is each app built around?</h3>
+<div class="cov">
+<div class="me"><span>FitTier</span><i style="width:30%"></i><em>3 of 6</em></div>
+<div><span>Cronometer</span><i style="width:20%"></i><em>2 of 6</em></div>
+<div><span>MacroFactor</span><i style="width:20%"></i><em>2 of 6</em></div>
+<div><span>MyFitnessPal</span><i style="width:15%"></i><em>1.5 of 6</em></div>
+<div><span>Cal AI</span><i style="width:10%"></i><em>1 of 6</em></div>
+<div><span>Lose It!</span><i style="width:10%"></i><em>1 of 6</em></div>
+</div>
+<p><small>Counted from the table above (half circle = 0.5). These six criteria were chosen by FitTier, so treat the chart as a guide to focus, not a quality ranking: apps with a narrower focus can be better at that one thing.</small></p>
 
 <h2>How FitTier grades your day</h2>
 <p class="sub">Most trackers stop at calories. FitTier turns the whole day into one score from 0 to 100.</p>
@@ -134,7 +192,7 @@ ul.plain{padding-left:20px;color:#cfcfda}
 <h2>Each app in 10 seconds</h2>
 <p class="sub">Green = a strength, orange = a trade-off.</p>
 <div class="cards">
-<div class="card me"><h3>FitTier <span class="tag">iPhone</span></h3><ul><li class="y">Photo logging + one daily S to F grade</li><li class="y">Sleep, mood, workouts count too</li><li class="y">AI coach, streaks, history calendar</li><li class="n">iPhone only, newer app</li><li class="n">Not for deep micronutrient data</li></ul><p><a href="/ai-calorie-tracker.html">How it works</a> &middot; <a href="/daily-fitness-score.html">How the grade works</a></p></div>
+<div class="card me"><h3>FitTier <span class="tag">iPhone</span></h3><ul><li class="y">Photo logging + one daily S to F grade</li><li class="y">Sleep, mood, workouts count too</li><li class="y">AI coach, streaks, history calendar</li><li class="y">Personalized plan and calorie targets</li><li class="n">iPhone app; not built for deep micronutrient data</li></ul><p><a href="/ai-calorie-tracker.html">How it works</a> &middot; <a href="/daily-fitness-score.html">How the grade works</a></p></div>
 <div class="card"><h3>Cal AI</h3><ul><li class="y">Photo-first calorie estimates</li><li class="y">Very fast logging</li><li class="n">Focused on calories and macros only</li><li class="n">No sleep, mood or daily grade</li></ul><p><a href="/cal-ai-alternative.html">FitTier as a Cal AI alternative</a></p></div>
 <div class="card"><h3>MyFitnessPal</h3><ul><li class="y">Very large food database, barcodes</li><li class="y">Established since 2005</li><li class="n">User-submitted entries can differ</li><li class="n">More typing than photo-first apps</li></ul><p><a href="/myfitnesspal-alternative.html">FitTier as a MyFitnessPal alternative</a></p></div>
 <div class="card"><h3>Lose It!</h3><ul><li class="y">Simple daily calorie budget</li><li class="y">Familiar, easy routine</li><li class="n">Mostly a calorie budget</li><li class="n">Less about recovery and habits</li></ul><p><a href="/lose-it-alternative.html">FitTier as a Lose It! alternative</a></p></div>
