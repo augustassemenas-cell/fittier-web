@@ -46,6 +46,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [A WHOOP alternative without a wearable](https://fittier.app/whoop-alternative-without-wearable.html): What a phone-only app can and cannot measure, and how FitTier grades your logged day.
 - [How to know if you had a healthy day](https://fittier.app/how-to-know-if-you-had-a-healthy-day.html): Five end-of-day checks for sleep, movement, food, mood and consistency.
 - [Best calorie tracker apps compared (2026)](https://fittier.app/best-calorie-tracker-apps-compared.html): FitTier vs Cal AI, MyFitnessPal, Lose It!, Cronometer and MacroFactor: who each app is best for, with an honest comparison table.
+- [Rate your day apps: self-rating or a calculated grade](https://fittier.app/rate-your-day-app.html): Daylio, Rated Days and FitTier compared.
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
 
