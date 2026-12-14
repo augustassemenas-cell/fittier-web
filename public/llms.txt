@@ -49,6 +49,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [Rate your day apps: self-rating or a calculated grade](https://fittier.app/rate-your-day-app.html): Daylio, Rated Days and FitTier compared.
 - [A SnapCalorie alternative with a daily grade](https://fittier.app/snapcalorie-alternative.html): FitTier logs meals from a photo and grades your day S to F; SnapCalorie offers more nutrient detail.
 - [A YAZIO alternative with a daily grade](https://fittier.app/yazio-alternative.html): FitTier grades food, workouts, sleep and mood from S to F; YAZIO is stronger for recipes, meal plans, barcode scanning and fasting.
+- [All FitTier guides](https://fittier.app/guides.html): every guide and comparison in one list.
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
 
