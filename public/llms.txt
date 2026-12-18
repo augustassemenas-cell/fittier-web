@@ -52,6 +52,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [A Lifesum alternative with a daily grade](https://fittier.app/lifesum-alternative.html): FitTier grades food, workouts, sleep and mood from S to F; Lifesum is stronger for meal plans, barcode scanning and Apple Watch.
 - [Food and mood tracker apps for iPhone](https://fittier.app/food-and-mood-tracker-app.html): Bearable for patterns, Ate for a photo journal, FitTier for a daily S to F grade including mood.
 - [An Oura alternative without a ring](https://fittier.app/oura-alternative-without-ring.html): What a phone-only app can and cannot replace; Oura, Bevel and FitTier compared.
+- [How to build a daily health scorecard](https://fittier.app/daily-health-scorecard.html): five rows, a 0 to 10 score, a weekly review and common mistakes.
 - [All FitTier guides](https://fittier.app/guides.html): every guide and comparison in one list.
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
