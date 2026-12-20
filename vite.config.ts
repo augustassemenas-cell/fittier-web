@@ -28,6 +28,20 @@ export default defineConfig(() => {
         },
       },
     ],
+    build: {
+      rollupOptions: {
+        // Extra entry: a stable-named analytics bundle (/hc.js) loaded by the
+        // static public/*.html pages, which are not part of the React bundle.
+        input: {
+          main: path.resolve(__dirname, 'index.html'),
+          hc: path.resolve(__dirname, 'src/heycatch-static.ts'),
+        },
+        output: {
+          entryFileNames: (chunk: {name: string}) =>
+            chunk.name === 'hc' ? 'hc.js' : 'assets/[name]-[hash].js',
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
