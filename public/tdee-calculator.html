@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TDEE Calculator: Estimate Your Maintenance Calories | FitTier</title>
+<meta name="description" content="Free TDEE calculator: enter age, weight, height and activity to estimate your maintenance calories and see simple deficit and surplus targets (Mifflin-St Jeor).">
+<link rel="canonical" href="https://fittier.app/tdee-calculator.html">
+<meta property="og:title" content="TDEE Calculator: Estimate Your Maintenance Calories | FitTier"><meta property="og:description" content="Free TDEE calculator: enter age, weight, height and activity to estimate your maintenance calories and see simple deficit and surplus targets (Mifflin-St Jeor)."><meta property="og:type" content="article"><meta property="og:url" content="https://fittier.app/tdee-calculator.html">
+<meta property="og:image" content="https://fittier.app/src/assets/images/appstore_1_tier.png">
+<meta name="apple-itunes-app" content="app-id=6799959086">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "TDEE Calculator: Estimate Your Maintenance Calories", "description": "Free TDEE calculator using the Mifflin-St Jeor equation, with simple deficit and surplus targets.", "url": "https://fittier.app/tdee-calculator.html", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "about": {"@type": "SoftwareApplication", "name": "FitTier", "applicationCategory": "HealthApplication", "operatingSystem": "iOS", "downloadUrl": "https://apps.apple.com/app/id6799959086"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is TDEE?", "acceptedAnswer": {"@type": "Answer", "text": "TDEE is total daily energy expenditure: roughly the calories you burn in a day, including activity. This calculator estimates it as resting burn (BMR) times an activity factor."}}, {"@type": "Question", "name": "How accurate is a TDEE calculator?", "acceptedAnswer": {"@type": "Answer", "text": "It gives an estimate, not a measurement. In the 1990 study behind the Mifflin-St Jeor equation, the equation explained about 71 percent of the variation in measured resting energy use, so individual results can differ noticeably."}}, {"@type": "Question", "name": "Which equation does this calculator use?", "acceptedAnswer": {"@type": "Answer", "text": "The Mifflin-St Jeor equation, published in 1990 from measurements of 498 healthy adults aged 19 to 78. The authors found the older Harris-Benedict equations overestimated measured resting energy use by 5 percent in their sample."}}, {"@type": "Question", "name": "How many calories below TDEE should I eat to lose weight?", "acceptedAnswer": {"@type": "Answer", "text": "The NIH says eating about 500 fewer calories than you burn each day should lead to roughly one pound of weight loss per week. Talk to a doctor or dietitian before making big changes."}}]}]}</script>
+<style>body{margin:0;background:#0D0D11;color:#F5F5F8;font:17px/1.6 system-ui,-apple-system,sans-serif}main{max-width:720px;margin:0 auto;padding:48px 20px 80px}a{color:#A99BFF}h1{font-size:34px;line-height:1.15}h2{margin-top:36px;font-size:22px}.cta{display:inline-block;margin:12px 0;padding:14px 22px;border-radius:12px;background:#7C6CF0;color:#fff;text-decoration:none;font-weight:600}small{color:#9A9AA8}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}td,th{border:1px solid #2a2a36;padding:8px 10px;text-align:left;vertical-align:top}th{background:#17171f}
+.card{background:#12121a;border:1px solid #2a2a36;border-radius:14px;padding:18px;margin:16px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.grid{grid-template-columns:1fr}}label{display:block;font-size:14px;color:#9A9AA8;margin-bottom:4px}input,select{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #2a2a36;background:#0D0D11;color:#F5F5F8;font:inherit}button{margin-top:14px;padding:14px 22px;border:0;border-radius:12px;background:#7C6CF0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.big{font-size:40px;font-weight:700;line-height:1.1}.row{display:flex;align-items:center;gap:10px;margin:8px 0}.row span.l{width:110px;font-size:14px;color:#9A9AA8;flex:none}.bar{height:26px;border-radius:6px;background:#7C6CF0;flex:none}.bar.m{background:#A99BFF}.row b{font-size:15px}.warn{color:#F5C26B;font-size:15px}.stats{display:flex;gap:24px;flex-wrap:wrap}</style></head>
+<body><main><p><a href="/">FitTier</a></p><h1>TDEE calculator: estimate your maintenance calories</h1>
+<p>Enter your details to estimate the calories you burn per day (TDEE) and see simple targets for losing, maintaining or gaining weight.</p>
+<form id="calc" class="card" autocomplete="off"><div class="grid">
+<div><label for="sex">Equation version</label><select id="sex"><option value="m">Men</option><option value="f">Women</option></select></div>
+<div><label for="unit">Units</label><select id="unit"><option value="met">Metric (kg, cm)</option><option value="imp">Imperial (lb, in)</option></select></div>
+<div><label for="age">Age (19 to 78)</label><input id="age" type="number" inputmode="numeric" value="30"></div>
+<div><label for="w" id="wl">Weight (kg)</label><input id="w" type="number" inputmode="decimal" value="80"></div>
+<div><label for="h" id="hl">Height (cm)</label><input id="h" type="number" inputmode="decimal" value="180"></div>
+<div><label for="act">Activity</label><select id="act"><option value="1.2">Mostly sitting</option><option value="1.375">Light exercise, 1 to 3 days</option><option value="1.55" selected>Moderate exercise, 3 to 5 days</option><option value="1.725">Hard exercise, 6 to 7 days</option><option value="1.9">Very hard exercise or physical job</option></select></div>
+</div><button type="submit">Calculate</button> <small>Starts with example values. Nothing is stored or sent.</small>
+<p class="warn" id="msg"></p>
+<div id="out" aria-live="polite"></div></form>
+<noscript><p>The calculator needs JavaScript. Without it, use the formula in the table below and the worked example.</p></noscript>
+<h2>The formula in short</h2>
+<table><tr><th>Step</th><th>Calculation</th></tr>
+<tr><th>1. Resting burn (BMR)</th><td>Men: 10 x kg + 6.25 x cm - 5 x age + 5<br>Women: 10 x kg + 6.25 x cm - 5 x age - 161</td></tr>
+<tr><th>2. TDEE</th><td>BMR x activity factor (1.2, 1.375, 1.55, 1.725 or 1.9)</td></tr>
+<tr><th>3. Target</th><td>TDEE adjusted by a percentage for your goal</td></tr></table>
+<p>Example: man, 30, 80 kg, 180 cm, moderate exercise. BMR 1,780, TDEE about 2,759 kcal.</p>
+<h2>How to use your number</h2>
+<ul><li><b>Lose weight slowly:</b> start around 10 to 20 percent below TDEE.</li><li><b>Keep weight:</b> eat near TDEE.</li><li><b>Gain muscle:</b> a small surplus of 5 to 10 percent is a common starting point.</li><li><b>Check, then adjust:</b> log for two weeks and watch your weight trend. If nothing moves, change calories by 100 to 200.</li></ul>
+<p>For reference, the NIH says eating about 500 fewer calories than you burn each day should lead to roughly one pound of weight loss per week. Very low targets should only be used with a doctor or dietitian.</p>
+<p>FitTier logs meals from a photo and shows calories and protein, so you can compare what you eat with your target. <a class="cta" href="https://apps.apple.com/app/id6799959086">Get FitTier on the App Store</a></p><p><small>3-day free trial on the FitTier Pro annual plan. Last reviewed December 19, 2026.</small></p>
+<h2>How accurate is it?</h2>
+<p>It is an estimate. In the 1990 study behind the equation, it explained about 71 percent of the variation in measured resting energy use, so your real burn can be higher or lower. The activity factors are rough, commonly used multipliers. Use the result as a starting point and adjust from your own weight trend.</p>
+<h2>Questions</h2><h3>What is TDEE?</h3><p>TDEE is total daily energy expenditure: roughly the calories you burn in a day, including activity. This calculator estimates it as resting burn (BMR) times an activity factor.</p><h3>How accurate is a TDEE calculator?</h3><p>It gives an estimate, not a measurement. In the 1990 study behind the Mifflin-St Jeor equation, the equation explained about 71 percent of the variation in measured resting energy use, so individual results can differ noticeably.</p><h3>Which equation does this calculator use?</h3><p>The Mifflin-St Jeor equation, published in 1990 from measurements of 498 healthy adults aged 19 to 78. The authors found the older Harris-Benedict equations overestimated measured resting energy use by 5 percent in their sample.</p><h3>How many calories below TDEE should I eat to lose weight?</h3><p>The NIH says eating about 500 fewer calories than you burn each day should lead to roughly one pound of weight loss per week. Talk to a doctor or dietitian before making big changes.</p>
+<h2>Sources</h2><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/">Mifflin MD, et al. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr 1990</a></li><li><a href="https://newsinhealth.nih.gov/2022/12/healthy-weight-control">NIH News in Health: Healthy weight control, 2022</a></li></ul><p><small>General information, not medical advice. Not for children, pregnancy or medical conditions.</small></p>
+<h2>More</h2><ul><li><a href="/how-many-calories-should-i-eat.html">How many calories should I eat a day?</a></li><li><a href="/how-to-lose-weight-calorie-deficit.html">Calorie deficit basics</a></li><li><a href="/how-much-protein-per-day.html">How much protein do I need?</a></li><li><a href="/guides.html">All guides</a></li><li><a href="/">FitTier home</a></li></ul><p><small>FitTier is a wellness tracking app and does not provide medical advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/support.html">Support</a></small></p>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function fmt(x){return (Math.round(x/10)*10).toLocaleString('en-US')}
+function run(e){
+ if(e)e.preventDefault();
+ var imp=$('unit').value==='imp',male=$('sex').value==='m';
+ var age=parseFloat($('age').value),w=parseFloat($('w').value),h=parseFloat($('h').value),a=parseFloat($('act').value);
+ var out=$('out'),msg=$('msg');out.textContent='';msg.textContent='';
+ if(imp){w=w*0.45359237;h=h*2.54}
+ if(!(age>=19&&age<=78)){msg.textContent='This equation was studied in adults aged 19 to 78. Enter an age in that range.';return}
+ if(!(w>=30&&w<=300&&h>=120&&h<=230)){msg.textContent='Please check weight and height.';return}
+ var bmr=10*w+6.25*h-5*age+(male?5:-161),tdee=bmr*a;
+ var s=document.createElement('div');s.className='stats';
+ [['Resting burn (BMR)',bmr],['Maintenance (TDEE)',tdee]].forEach(function(p){var d=document.createElement('div');var l=document.createElement('small');l.textContent=p[0];var b=document.createElement('div');b.className='big';b.textContent=fmt(p[1]);var k=document.createElement('small');k.textContent=' kcal / day';d.appendChild(l);d.appendChild(b);d.appendChild(k);s.appendChild(d)});
+ out.appendChild(s);
+ var rows=[['-20%',0.8],['-10%',0.9],['Maintenance',1],['+5%',1.05],['+10%',1.1]],max=tdee*1.1;
+ rows.forEach(function(r){var v=tdee*r[1],row=document.createElement('div');row.className='row';var l=document.createElement('span');l.className='l';l.textContent=r[0];var bar=document.createElement('div');bar.className='bar'+(r[1]===1?' m':'');bar.style.width=(v/max*55)+'%';var t=document.createElement('b');t.textContent=fmt(v);row.appendChild(l);row.appendChild(bar);row.appendChild(t);out.appendChild(row)});
+ var note=document.createElement('p');note.innerHTML='';
+ var sm=document.createElement('small');sm.textContent='Rounded to the nearest 10 kcal. Bars are proportional.';note.appendChild(sm);out.appendChild(note);
+ if(tdee*0.8<bmr){msg.textContent='The lowest target is below your estimated resting burn. Talk to a doctor or dietitian before eating that little.'}
+}
+function units(){var imp=$('unit').value==='imp';$('wl').textContent=imp?'Weight (lb)':'Weight (kg)';$('hl').textContent=imp?'Height (in)':'Height (cm)';
+ if(imp){$('w').value=Math.round(parseFloat($('w').value)*2.20462);$('h').value=Math.round(parseFloat($('h').value)/2.54)}else{$('w').value=Math.round(parseFloat($('w').value)/2.20462);$('h').value=Math.round(parseFloat($('h').value)*2.54)}run()}
+$('calc').addEventListener('submit',run);$('unit').addEventListener('change',units);['sex','act'].forEach(function(i){$(i).addEventListener('change',function(){run()})});run();
+})();
+</script></main></body></html>

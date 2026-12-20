@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://fittier.app/how-to-lose-weight-calorie-deficit.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -92,17 +92,17 @@
   </url>
   <url>
     <loc>https://fittier.app/how-many-calories-should-i-eat.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fittier.app/how-much-protein-per-day.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fittier.app/how-many-hours-of-sleep-for-fitness.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -203,6 +203,11 @@
   <url>
     <loc>https://fittier.app/daily-health-scorecard.html</loc>
     <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fittier.app/tdee-calculator.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
