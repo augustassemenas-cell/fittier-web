@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Macro Calculator: Calories to Protein, Carbs and Fat | FitTier</title>
+<meta name="description" content="Free macro calculator: enter your daily calories and weight, pick a protein target and fat share, and get grams of protein, carbs and fat checked against standard ranges.">
+<link rel="canonical" href="https://fittier.app/macro-calculator.html">
+<meta property="og:title" content="Macro Calculator: Calories to Protein, Carbs and Fat | FitTier"><meta property="og:description" content="Free macro calculator: enter your daily calories and weight, pick a protein target and fat share, and get grams of protein, carbs and fat checked against standard ranges."><meta property="og:type" content="article"><meta property="og:url" content="https://fittier.app/macro-calculator.html">
+<meta property="og:image" content="https://fittier.app/src/assets/images/appstore_1_tier.png">
+<meta name="apple-itunes-app" content="app-id=6799959086">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Macro Calculator: Calories to Protein, Carbs and Fat", "description": "Free macro calculator that turns a calorie target into grams of protein, carbs and fat and checks them against standard ranges.", "url": "https://fittier.app/macro-calculator.html", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "about": {"@type": "SoftwareApplication", "name": "FitTier", "applicationCategory": "HealthApplication", "operatingSystem": "iOS", "downloadUrl": "https://apps.apple.com/app/id6799959086"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are macros?", "acceptedAnswer": {"@type": "Answer", "text": "Macros are the three nutrients that supply calories: protein, carbohydrate and fat. Protein and carbohydrate provide about 4 calories per gram and fat about 9 calories per gram."}}, {"@type": "Question", "name": "What is a normal macro split?", "acceptedAnswer": {"@type": "Answer", "text": "The US National Academies give adult ranges of 45 to 65 percent of calories from carbohydrate, 20 to 35 percent from fat and 10 to 35 percent from protein. Any split inside those ranges is within the standard guidance."}}, {"@type": "Question", "name": "How many grams of protein should I set?", "acceptedAnswer": {"@type": "Answer", "text": "The adult RDA is 0.8 g per kg of body weight. A sports nutrition position stand describes about 1.4 to 2.0 g per kg for exercising people, and a muscle-gain meta-analysis found benefits levelling off near 1.6 g per kg."}}, {"@type": "Question", "name": "Do macros matter more than calories?", "acceptedAnswer": {"@type": "Answer", "text": "Calories set your total energy intake; macros describe how that energy is split. The NIH links weight change to the gap between calories eaten and burned, so start with a calorie target and then use macros to shape it."}}]}]}</script>
+<style>body{margin:0;background:#0D0D11;color:#F5F5F8;font:17px/1.6 system-ui,-apple-system,sans-serif}main{max-width:720px;margin:0 auto;padding:48px 20px 80px}a{color:#A99BFF}h1{font-size:34px;line-height:1.15}h2{margin-top:36px;font-size:22px}.cta{display:inline-block;margin:12px 0;padding:14px 22px;border-radius:12px;background:#7C6CF0;color:#fff;text-decoration:none;font-weight:600}small{color:#9A9AA8}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}td,th{border:1px solid #2a2a36;padding:8px 10px;text-align:left;vertical-align:top}th{background:#17171f}
+.card{background:#12121a;border:1px solid #2a2a36;border-radius:14px;padding:18px;margin:16px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.grid{grid-template-columns:1fr}}label{display:block;font-size:14px;color:#9A9AA8;margin-bottom:4px}input,select{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #2a2a36;background:#0D0D11;color:#F5F5F8;font:inherit}button{margin-top:14px;padding:14px 22px;border:0;border-radius:12px;background:#7C6CF0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.big{font-size:36px;font-weight:700;line-height:1.1}.stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:6px}.warn{color:#F5C26B;font-size:15px}.stack{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:16px 0 6px}.stack div{height:100%}.key{display:flex;gap:16px;flex-wrap:wrap;font-size:15px;color:#9A9AA8}.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}</style></head>
+<body><main><p><a href="/">FitTier</a></p><h1>Macro calculator: turn calories into grams</h1>
+<p><b>Short answer:</b> set protein first from your body weight, choose how much of your calories come from fat, and let carbs fill the rest. The calculator below does the math and flags results outside the usual ranges.</p>
+<form id="calc" class="card" autocomplete="off"><div class="grid">
+<div><label for="cal">Daily calories (kcal)</label><input id="cal" type="number" inputmode="numeric" value="2200"></div>
+<div><label for="unit">Weight units</label><select id="unit"><option value="kg">Kilograms</option><option value="lb">Pounds</option></select></div>
+<div><label for="w" id="wl">Weight (kg)</label><input id="w" type="number" inputmode="decimal" value="75"></div>
+<div><label for="pp">Protein target</label><select id="pp"><option value="0.8">0.8 g/kg: RDA, general health</option><option value="1.4">1.4 g/kg: low end, exercising adults</option><option value="1.6" selected>1.6 g/kg: muscle-gain research</option><option value="2">2.0 g/kg: high end, exercising adults</option></select></div>
+<div><label for="fp">Fat share of calories</label><select id="fp"><option value="20">20%</option><option value="25">25%</option><option value="30" selected>30%</option><option value="35">35%</option></select></div>
+</div><button type="submit">Calculate</button> <small>Starts with example values. Nothing is stored or sent.</small>
+<p class="warn" id="msg"></p>
+<div id="out" aria-live="polite"></div></form>
+<noscript><p>The calculator needs JavaScript. Without it, use the steps in the table below.</p></noscript>
+<h2>How the numbers are worked out</h2>
+<table><tr><th>Step</th><th>Calculation</th></tr>
+<tr><th>1. Protein</th><td>weight in kg x grams per kg = grams. Calories = grams x 4</td></tr>
+<tr><th>2. Fat</th><td>calories x fat share = fat calories. Grams = fat calories / 9</td></tr>
+<tr><th>3. Carbs</th><td>calories left after protein and fat. Grams = those calories / 4</td></tr></table>
+<h2>Reference numbers</h2>
+<table><tr><th>Item</th><th>Figure</th><th>Source</th></tr>
+<tr><td>Calories per gram</td><td>Protein 4, carbohydrate 4, fat 9</td><td>USDA Agricultural Research magazine</td></tr>
+<tr><td>Adult carbohydrate range</td><td>45 to 65 percent of calories</td><td>US National Academies</td></tr>
+<tr><td>Adult fat range</td><td>20 to 35 percent of calories</td><td>US National Academies</td></tr>
+<tr><td>Adult protein range</td><td>10 to 35 percent of calories</td><td>US National Academies</td></tr>
+<tr><td>Protein, general health</td><td>0.8 g per kg per day (RDA)</td><td>Weiler et al. 2023</td></tr>
+<tr><td>Protein, exercising adults</td><td>about 1.4 to 2.0 g per kg per day</td><td>ISSN position stand 2017</td></tr>
+<tr><td>Protein, muscle gain</td><td>about 1.6 g per kg (95% range to 2.2)</td><td>Morton et al. 2018</td></tr></table>
+<h2>Worked example</h2>
+<p>A person weighing 75 kg who eats 2,200 kcal a day, with protein at 1.6 g/kg and 30 percent of calories from fat:</p>
+<table><tr><th>Macro</th><th>Grams</th><th>Calories</th><th>Share</th></tr>
+<tr><td>Protein</td><td>120 g</td><td>480</td><td>22%</td></tr>
+<tr><td>Fat</td><td>73 g</td><td>660</td><td>30%</td></tr>
+<tr><td>Carbs</td><td>265 g</td><td>1,060</td><td>48%</td></tr></table>
+<p><small>Grams are rounded. The three shares add up to 100 percent of the 2,200 kcal and all sit inside the standard adult ranges.</small></p>
+<h2>How to use it</h2>
+<ul><li><b>Start with calories.</b> If you do not have a target yet, use the <a href="/tdee-calculator.html">TDEE calculator</a> first.</li><li><b>Protein is the one to set deliberately.</b> See <a href="/how-much-protein-per-day.html">how much protein you need per day</a>.</li><li><b>Fat and carbs are flexible.</b> Within the ranges above, pick the split you can follow day after day.</li><li><b>Check, then adjust.</b> Log for two weeks, watch your weight trend and change one number at a time.</li></ul>
+<p>FitTier logs meals from a photo and shows calories, protein, carbs and fat, so you can compare what you ate with these targets. <a class="cta" href="https://apps.apple.com/app/id6799959086">Get FitTier on the App Store</a></p><p><small>3-day free trial on the FitTier Pro annual plan. Last reviewed December 20, 2026.</small></p>
+<h2>Questions</h2><h3>What are macros?</h3><p>Macros are the three nutrients that supply calories: protein, carbohydrate and fat. Protein and carbohydrate provide about 4 calories per gram and fat about 9 calories per gram.</p><h3>What is a normal macro split?</h3><p>The US National Academies give adult ranges of 45 to 65 percent of calories from carbohydrate, 20 to 35 percent from fat and 10 to 35 percent from protein. Any split inside those ranges is within the standard guidance.</p><h3>How many grams of protein should I set?</h3><p>The adult RDA is 0.8 g per kg of body weight. A sports nutrition position stand describes about 1.4 to 2.0 g per kg for exercising people, and a muscle-gain meta-analysis found benefits levelling off near 1.6 g per kg.</p><h3>Do macros matter more than calories?</h3><p>Calories set your total energy intake; macros describe how that energy is split. The NIH links weight change to the gap between calories eaten and burned, so start with a calorie target and then use macros to shape it.</p>
+<h2>Sources</h2><ul><li><a href="https://www.nationalacademies.org/news/2002/09/report-offers-new-eating-and-physical-activity-targets-to-reduce-chronic-disease-risk">National Academies: new eating and physical activity targets to reduce chronic disease risk, 2002</a> (adult ranges for carbohydrate, fat and protein)</li><li><a href="https://agresearchmag.ars.usda.gov/2013/sep/calories">USDA Agricultural Research magazine, September 2013</a> (4 calories per gram for protein and carbohydrate, 9 for fat)</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9963165">Weiler M, et al. Nutrients 2023</a> (adult RDA 0.8 g/kg/day)</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/">J&auml;ger R, et al. ISSN position stand: protein and exercise, 2017</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">Morton RW, et al. Br J Sports Med 2018</a> (muscle-gain meta-analysis)</li><li><a href="https://newsinhealth.nih.gov/2022/12/healthy-weight-control">NIH News in Health: Healthy weight control, 2022</a></li></ul><p><small>General information, not medical advice. Not for children, pregnancy or medical conditions such as diabetes or kidney disease; ask a doctor or dietitian first.</small></p>
+<h2>More</h2><ul><li><a href="/tdee-calculator.html">TDEE calculator: estimate your maintenance calories</a></li><li><a href="/how-much-protein-per-day.html">How much protein do I need?</a></li><li><a href="/how-many-calories-should-i-eat.html">How many calories should I eat a day?</a></li><li><a href="/macro-tracker-app.html">Macro and protein tracker for iPhone</a></li><li><a href="/guides.html">All guides</a></li><li><a href="/">FitTier home</a></li></ul><p><small>FitTier is a wellness tracking app and does not provide medical advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/support.html">Support</a></small></p>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function r(x){return Math.round(x)}
+function run(e){
+ if(e)e.preventDefault();
+ var cal=parseFloat($('cal').value),w=parseFloat($('w').value),pp=parseFloat($('pp').value),fp=parseFloat($('fp').value)/100;
+ var out=$('out'),msg=$('msg');out.textContent='';msg.textContent='';
+ if($('unit').value==='lb')w=w*0.45359237;
+ if(!(cal>=1200&&cal<=6000)){msg.textContent='Enter daily calories between 1,200 and 6,000.';return}
+ if(!(w>=30&&w<=300)){msg.textContent='Please check your weight.';return}
+ var pg=w*pp,pk=pg*4,fk=cal*fp,fg=fk/9,ck=cal-pk-fk,cg=ck/4;
+ if(ck<0){msg.textContent='Protein and fat use more than your calories. Lower the protein target or the fat share.';return}
+ var ps=pk/cal*100,fs=fp*100,cs=ck/cal*100;
+ var items=[['Protein',pg,pk,ps,'#7C6CF0'],['Fat',fg,fk,fs,'#F5C26B'],['Carbs',cg,ck,cs,'#A99BFF']];
+ var st=document.createElement('div');st.className='stats';
+ items.forEach(function(it){var d=document.createElement('div');var l=document.createElement('small');l.textContent=it[0];var b=document.createElement('div');b.className='big';b.textContent=r(it[1])+' g';var k=document.createElement('small');k.textContent=r(it[2]).toLocaleString('en-US')+' kcal, '+r(it[3])+'%';d.appendChild(l);d.appendChild(b);d.appendChild(k);st.appendChild(d)});
+ out.appendChild(st);
+ var bar=document.createElement('div');bar.className='stack';
+ items.forEach(function(it){var s=document.createElement('div');s.style.width=it[3]+'%';s.style.background=it[4];s.title=it[0];bar.appendChild(s)});
+ out.appendChild(bar);
+ var key=document.createElement('div');key.className='key';
+ items.forEach(function(it){var s=document.createElement('span');var d=document.createElement('span');d.className='dot';d.style.background=it[4];s.appendChild(d);s.appendChild(document.createTextNode(it[0]+' '+r(it[3])+'%'));key.appendChild(s)});
+ out.appendChild(key);
+ var notes=[];
+ if(cs<45||cs>65)notes.push('carbs ('+r(cs)+'%) are outside the 45 to 65% adult range');
+ if(ps<10||ps>35)notes.push('protein ('+r(ps)+'%) is outside the 10 to 35% adult range');
+ if(notes.length)msg.textContent='Heads up: '+notes.join(' and ')+'. That is not automatically wrong, but talk to a doctor or dietitian before using it long term.';
+}
+function units(){var lb=$('unit').value==='lb';$('wl').textContent=lb?'Weight (lb)':'Weight (kg)';var v=parseFloat($('w').value);if(v){$('w').value=lb?r(v*2.20462):r(v/2.20462)}run()}
+$('calc').addEventListener('submit',run);$('unit').addEventListener('change',units);['pp','fp'].forEach(function(i){$(i).addEventListener('change',function(){run()})});run();
+})();
+</script></main></body></html>
