@@ -81,4 +81,5 @@ function run(e){
 function units(){var lb=$('unit').value==='lb';$('wl').textContent=lb?'Weight (lb)':'Weight (kg)';var v=parseFloat($('w').value);if(v){$('w').value=lb?r(v*2.20462):r(v/2.20462)}run()}
 $('calc').addEventListener('submit',run);$('unit').addEventListener('change',units);['pp','fp'].forEach(function(i){$(i).addEventListener('change',function(){run()})});run();
 })();
-</script></main></body></html>
+</script></main><script type="module" src="/hc.js"></script>
+</body></html>

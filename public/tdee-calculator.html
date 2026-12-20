@@ -64,4 +64,5 @@ function units(){var imp=$('unit').value==='imp';$('wl').textContent=imp?'Weight
  if(imp){$('w').value=Math.round(parseFloat($('w').value)*2.20462);$('h').value=Math.round(parseFloat($('h').value)/2.54)}else{$('w').value=Math.round(parseFloat($('w').value)/2.20462);$('h').value=Math.round(parseFloat($('h').value)*2.54)}run()}
 $('calc').addEventListener('submit',run);$('unit').addEventListener('change',units);['sex','act'].forEach(function(i){$(i).addEventListener('change',function(){run()})});run();
 })();
-</script></main></body></html>
+</script></main><script type="module" src="/hc.js"></script>
+</body></html>
