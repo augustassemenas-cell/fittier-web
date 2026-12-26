@@ -56,6 +56,7 @@ FitTier works as an AI calorie and meal tracker: snap a photo of a meal to get c
 - [TDEE calculator: estimate your maintenance calories](https://fittier.app/tdee-calculator.html): free calculator using the Mifflin-St Jeor equation, with deficit and surplus targets.
 - [Macro calculator: calories to protein, carbs and fat](https://fittier.app/macro-calculator.html): free calculator that turns a calorie target into grams of protein, carbs and fat and checks them against standard adult ranges.
 - [Augis, author of the FitTier guides](https://fittier.app/author/augis.html): who writes the FitTier guides and comparisons.
+- [What is FitTier?](https://fittier.app/what-is-fittier.html): fact sheet on what FitTier is, how the S to F grade works, and how it differs from similarly named apps.
 - [All FitTier guides](https://fittier.app/guides.html): every guide and comparison in one list.
 - [Support](https://fittier.app/support.html): help and contact
 - [Privacy Policy](https://fittier.app/privacy.html)
